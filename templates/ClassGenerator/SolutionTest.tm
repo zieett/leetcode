@@ -1,4 +1,4 @@
-package leetcode.{name}[-s]
+package leetcode.{leetCodeProblem}[-s]
 
 import org.junit.jupiter.api.Test
 

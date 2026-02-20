@@ -1,6 +1,6 @@
-package leetcode.{name}[-s]
+package leetcode.{leetCodeProblem}[-s]
 
-//{leetCodeLink}
+//https://leetcode.com/problems/{leetCodeProblem}[-d]
 class Solution {
     fun solve(): Unit {
 

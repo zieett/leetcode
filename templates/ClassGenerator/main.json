@@ -2,19 +2,23 @@
   "name": "Class generator",
   "description": "Generate solution and solutionTest class",
   "param": [
-    "name",
-    "leetCodeLink"
+    "leetCodeProblem"
   ],
   "selectParam": [],
   "addFile": [
     {
       "name": "Solution.kt",
-      "path": "src/main/kotlin/leetcode/{name}[-s]",
+      "path": "main/kotlin/leetcode/{leetCodeProblem}[-s]",
       "fileTemplatePath": "Solution.tm"
     },
     {
+      "name": "README.md",
+      "path": "main/kotlin/leetcode/{leetCodeProblem}[-s]",
+      "fileTemplatePath": "README.tm"
+    },
+    {
       "name": "SolutionTest.kt",
-      "path": "src/test/kotlin/leetcode/{name}[-s]",
+      "path": "test/kotlin/leetcode/{leetCodeProblem}[-s]",
       "fileTemplatePath": "SolutionTest.tm"
     }
   ],
