@@ -1,0 +1,24 @@
+{
+  "name": "Class generator",
+  "description": "Generate solution and solutionTest class",
+  "param": [
+    "name",
+    "leetCodeLink"
+  ],
+  "selectParam": [],
+  "addFile": [
+    {
+      "name": "Solution.kt",
+      "path": "src/main/kotlin/leetcode/{name}[-s]",
+      "fileTemplatePath": "Solution.tm"
+    },
+    {
+      "name": "SolutionTest.kt",
+      "path": "src/test/kotlin/leetcode/{name}[-s]",
+      "fileTemplatePath": "SolutionTest.tm"
+    }
+  ],
+  "insertInFile": [],
+  "extensions": [],
+  "globalBasePath": ""
+}
